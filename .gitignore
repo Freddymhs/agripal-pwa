@@ -46,6 +46,7 @@ next-env.d.ts
 .serena/
 .codegraph/
 .cursor/
+.codex/
 
 # IDEs
 .idea/

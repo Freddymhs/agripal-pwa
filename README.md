@@ -1,3 +1,5 @@
+🤖 Proyecto asistido por IA — NO se contabiliza en CV/resume (no es práctica manual real).
+
 # AgriPlan PWA
 
 Sistema de planificación agrícola para pequeños agricultores de Arica, Chile.
